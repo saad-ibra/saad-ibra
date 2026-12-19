@@ -14,7 +14,7 @@ Offline-first, encrypted PKM with a timeline, links between notes, a 3D graph, a
 
 <br/>
 
-<a href="https://saadibra.mooo.com">
+<a href="https://saadibra.mooo.com/nomadsland/">
   <img src="https://img.shields.io/badge/Portfolio-2E6F40?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
 </a>
 
