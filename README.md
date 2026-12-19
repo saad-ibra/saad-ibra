@@ -22,10 +22,6 @@ Offline-first, encrypted PKM with a timeline, links between notes, a 3D graph, a
 
 <br/>
 
----
-
-<br/>
-
 <a href="https://linkedin.com/in/saadibrahimkhan" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
